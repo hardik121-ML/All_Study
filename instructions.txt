@@ -1,0 +1,8 @@
+
+
+Complete statistics with excel -- youtube
+sql with server and data modelling
+data visualization like power bi
+python till logistic regression
+Microsoft Certified: Azure AI Engineer Associate
+Azure Ai 102 exam -- https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-102

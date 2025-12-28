@@ -1,0 +1,46 @@
+Data Science RoadMap 2025:: (Jai Shree Ram, Jai BajrangBali)
+                    - 17 Nov, 2024
+
+Full RoadMap - https://github.com/krishnaik06/Perfect-Roadmap-To-Learn-Data-Science-In-2024
+
+Mathematics-Basics to Advanced for Data Science And GenAI - krish Naik
+
+--------------------Purana + Community Sections + One Shot
+
+statistics - https://www.youtube.com/playlist?list=PLZoTAELRMXVMgtxAboeAx-D9qbnY94Yay
+
+Python - https://www.youtube.com/playlist?list=PLZoTAELRMXVNUL99R4bDlVYsncUNvwUBB
+
+ML - https://www.youtube.com/playlist?list=PLZoTAELRMXVPBTrWtJkn3wWQxZkmTXGwe 
+
+https://www.youtube.com/playlist?list=PLTDARY42LDV7WGmlzZtY-w9pemyPrKNUZ
+
+DL - https://www.youtube.com/playlist?list=PLZoTAELRMXVPGU70ZGsckrMdr0FteeRUi
+
+https://www.youtube.com/playlist?list=PLZoTAELRMXVPiyueAqA_eQnsycC_DSBns
+
+NLP - https://www.youtube.com/playlist?list=PLZoTAELRMXVMdJ5sqbCK2LiM0HhQVWNzm
+
+https://www.youtube.com/playlist?list=PLTDARY42LDV67aWThoZxflLYGnD3Rh3VG
+
+projects - https://www.youtube.com/playlist?list=PLZoTAELRMXVPS-dOaVbAux22vzqdgoGhG
+
+My udemy - Complete Data Science,Machine Learning,DL,NLP Bootcamp - Krish Naik
+
+Deployment - Complete MLOps Bootcamp With 10+ End To End ML Projects
+
+Complete Generative AI Course With Langchain and Huggingface - Krish Naik
+
+Building Gen AI App 12+ Hands-on Projects with Gemini Pro
+
+
+Data Analytics - 2025:
+
+https://github.com/krishnaik06/Roadmap-To-Become-Data-Analyst-2024
+
+one shot - https://www.youtube.com/watch?v=PSNXoAs2FtQ&ab_channel=freeCodeCamp.org
+
+
+                 Har Har Mahadev
+
+                  17 April, 2024
